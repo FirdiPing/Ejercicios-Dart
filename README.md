@@ -43,6 +43,31 @@ Ejercicios-Dart/
 │       ├── temperaturas.dart
 │       └── main.dart
 │
+├── Relacion3/
+│   ├── 1sumaNumerosNaturales.dart
+│   ├── 2adivinaElNumero.dart
+│   ├── 3comprobarMayusculasMinusculas.dart
+│   ├── 4concatenarTiposDeDatos.dart
+│   ├── 5convertirStringsADatos.dart
+│   ├── 6invertirFraseYPalindromo.dart
+│   ├── 7buscarSubcadena.dart
+│   ├── 8validarColorRgb.dart
+│   ├── 9validarUrl.dart
+│   ├── 10validarCorreoElectronico.dart
+│   ├── 11validarDniEspanol.dart
+│   ├── 12probarLibreriaValidaciones.dart
+│   ├── 13gestionarListaColores.dart
+│   ├── 14gestionarGrupoWhatsapp.dart
+│   ├── 15analizarYCrearUri.dart
+│   ├── 16trabajarConFechas.dart
+│   ├── 17pruebasInicialesValidaciones.dart
+│   ├── 18pruebasAgrupadasColorRgb.dart
+│   ├── 19bateriaCompletaDePruebas.dart
+│   ├── 20funcionesAnonimas.dart
+│   │
+│   ├── lib/
+│      └── validaciones.dart
+│   
 └── Futuras relaciones...
 ```
 
@@ -132,6 +157,58 @@ Profundización en la creación, utilización y reutilización de funciones, tra
 
 ---
 
+### 🟣 3. Dart (III) – Ejercicios con funciones (2.ª parte)
+
+Continuación del trabajo con funciones en Dart, profundizando en la entrada y validación de datos, manipulación de cadenas de texto, expresiones regulares, colecciones, librerías propias, fechas, URI y pruebas unitarias.
+
+| Ejercicio | Contenido |
+|:---:|---|
+| 01 | Entrada de datos por consola y validación mediante `try-catch` |
+| 02 | Juego de adivinar un número aleatorio entre 1 y 100 |
+| 03 | Comprobación de cadenas en mayúsculas y minúsculas |
+| 04 | Conversión de diferentes tipos de datos a String mediante `toString()` |
+| 05 | Conversión de String a otros tipos de datos mediante `parse()` |
+| 06 | Inversión de palabras y caracteres, y comprobación de palíndromos |
+| 07 | Búsqueda de subcadenas y obtención de sus posiciones |
+| 08 | Validación de colores RGB mediante expresiones regulares |
+| 09 | Validación de direcciones URL |
+| 10 | Validación de correos electrónicos |
+| 11 | Validación de DNI español mediante comprobación de su letra |
+| 12 | Creación e importación de una librería propia: `validaciones.dart` |
+| 13 | Gestión de listas de colores mediante un menú interactivo |
+| 14 | Gestión de un grupo de WhatsApp mediante estructuras Map |
+| 15 | Codificación, decodificación y manipulación de URI |
+| 16 | Manejo de fechas y horas mediante `DateTime` e `intl` |
+| 17 | Creación de pruebas unitarias para las funciones de validación |
+| 18 | Pruebas unitarias agrupadas para la validación de colores RGB |
+| 19 | Batería completa de pruebas unitarias mediante `group()` |
+| 20 | Funciones anónimas, funciones flecha y funciones de orden superior |
+
+#### Conceptos trabajados
+
+- Entrada estándar mediante `stdin` y salida mediante `stdout`.
+- Conversión y validación de datos.
+- Gestión de excepciones con `try-catch`.
+- Generación de números aleatorios.
+- Manipulación de cadenas de texto (`String`).
+- Funciones de conversión: `toUpperCase()`, `toLowerCase()`, `toString()` y `parse()`.
+- Expresiones regulares (`RegExp`).
+- Validación de datos mediante patrones.
+- Creación y reutilización de librerías propias.
+- Manipulación de listas (`List`) y mapas (`Map`).
+- Métodos de colecciones: `add()`, `remove()`, `containsKey()`, `entries`, `values`, `keys`, etc.
+- Codificación, decodificación y análisis de URI.
+- Manejo de fechas y horas mediante `DateTime`.
+- Utilización de paquetes externos mediante `pubspec.yaml`.
+- Internacionalización y formato de fechas mediante `intl`.
+- Pruebas unitarias con el paquete `test`.
+- Agrupación de pruebas mediante `group()`.
+- Comprobación de resultados mediante `expect()`.
+- Funciones anónimas y funciones flecha (`=>`).
+- Funciones de orden superior: `forEach()` y `map()`.
+
+---
+
 ## Objetivos
 
 - Aprender los fundamentos del lenguaje Dart.
@@ -143,18 +220,9 @@ Profundización en la creación, utilización y reutilización de funciones, tra
 - Comprender la programación recursiva.
 - Mejorar las habilidades de programación.
 - Aprender a organizar y reutilizar el código.
-
----
-
-## Tecnologías utilizadas
-
-| Tecnología | Descripción |
-|---|---|
-| **Dart** | Lenguaje de programación utilizado para desarrollar los ejercicios. |
-| **Dart SDK** | Herramientas necesarias para ejecutar los programas. |
-| **Visual Studio Code** | Editor de código. |
-| **Git** | Sistema de control de versiones. |
-| **GitHub** | Plataforma de almacenamiento y gestión del repositorio. |
+- Profundizar en la validación y manipulación de datos.
+- Aprender a realizar pruebas unitarias.
+- Familiarizarse con las librerías y paquetes externos de Dart.
 
 ---
 
@@ -164,6 +232,8 @@ Profundización en la creación, utilización y reutilización de funciones, tra
 - [Dart – Lenguaje](https://dart.dev/language)
 - [Dart – Librerías](https://dart.dev/libraries)
 - [Dart – API Reference](https://api.dart.dev/)
+- [Dart – Testing](https://dart.dev/tools/testing)
+- [Dart – Paquetes](https://pub.dev/)
 
 ---
 
