@@ -10,3 +10,5 @@ final int DIAS_ANYO = (DateTime.now().year % 4 == 0) ? 366 : 365;
 print ('El año actual tiene $DIAS_ANYO dias y el valor maximo es $MAX_VALUE');
 
 }
+
+ 
