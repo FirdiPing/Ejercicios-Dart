@@ -66,15 +66,8 @@ Ejercicios-Dart/
 │   ├── 20funcionesAnonimas.dart
 │   │
 │   ├── lib/
-│   │   └── validaciones.dart
-│   │
-│   └── proyecto_testing/
-│       ├── lib/
-│       │   └── validaciones.dart
-│       ├── test/
-│       │   └── validaciones_test.dart
-│       └── pubspec.yaml
-│
+│      └── validaciones.dart
+│   
 └── Futuras relaciones...
 ```
 
