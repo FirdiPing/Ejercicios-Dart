@@ -226,20 +226,6 @@ Continuación del trabajo con funciones en Dart, profundizando en la entrada y v
 
 ---
 
-## Tecnologías utilizadas
-
-| Tecnología | Descripción |
-|---|---|
-| **Dart** | Lenguaje de programación utilizado para desarrollar los ejercicios. |
-| **Dart SDK** | Herramientas necesarias para ejecutar los programas. |
-| **Visual Studio Code** | Editor de código. |
-| **Git** | Sistema de control de versiones. |
-| **GitHub** | Plataforma de almacenamiento y gestión del repositorio. |
-| **Intl** | Paquete para internacionalización y formato de fechas. |
-| **Test** | Paquete para realizar pruebas unitarias en Dart. |
-
----
-
 ## Documentación oficial
 
 - [Dart – Página oficial](https://dart.dev/)
