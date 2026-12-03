@@ -1,7 +1,7 @@
 import '../lib/validaciones.dart';
 void main() {
-  print(esColorRgbValido('#4F6'));
-  print(esUrlValida('https://dart.dev'));
-  print(esCorreoValido('alumno@iesplayamar.es'));
-  print(esDniValido('12345678Z'));
+  print(isRGB(('#4F6')));
+  print(isURL('https://dart.dev'));
+  print(isEmail('alumno@iesplayamar.es'));
+  print(isDNI('12345678Z'));
 }
